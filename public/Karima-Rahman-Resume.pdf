@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1466 >>
+stream
+BT
+/F1 16 Tf
+50 750 Td
+(Karima Rahman - Full Stack Web Developer) Tj
+/F1 10 Tf
+0 -20 Td
+0 -16 Td
+(Dhaka, Bangladesh | karima.rahman.dev@gmail.com | +880 1712-345678) Tj
+0 -16 Td
+(------------------------------------------------------------------------) Tj
+0 -16 Td
+(SUMMARY: React-focused Full Stack Web Developer experienced in building) Tj
+0 -16 Td
+(accessible, responsive, and high-performance web applications.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(EXPERIENCE:) Tj
+0 -16 Td
+(- Frontend Developer \(React\), PixelCraft Studio \(Jun 2024 - Present\)) Tj
+0 -16 Td
+(  Built modular React + Tailwind dashboards; cut JS bundle size by 32%.) Tj
+0 -16 Td
+(- Web Development Intern, NextWave Digital \(Jan 2024 - May 2024\)) Tj
+0 -16 Td
+(  Created 18+ reusable UI primitives; raised Lighthouse score from 74 to 96.) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(EDUCATION:) Tj
+0 -16 Td
+(- B.Sc. in Computer Science & Engineering, North South University \(2020-2024\)) Tj
+0 -16 Td
+(  CGPA: 3.78 / 4.00) Tj
+0 -16 Td
+(- HSC \(Science\), Viqarunnisa Noon School & College \(2017-2019\) | GPA: 5.00) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(TECHNICAL SKILLS:) Tj
+0 -16 Td
+(- Frontend: React, JavaScript \(ES6+\), TypeScript, Tailwind CSS, Next.js) Tj
+0 -16 Td
+(- Backend: Node.js, Express.js, MongoDB, PostgreSQL, REST APIs, Firebase) Tj
+0 -16 Td
+(- Tools: Git, GitHub, Vite, Figma, Postman, Chrome DevTools, Vercel) Tj
+0 -16 Td
+() Tj
+0 -16 Td
+(PROJECTS: Kinetix Workspace | Verdant Market | PulseCare Clinic) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001758 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1828
+%%EOF
