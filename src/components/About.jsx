@@ -1,31 +1,39 @@
-import { useEffect, useRef } from 'react';
-import { motion } from 'framer-motion';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Code2, HeartHandshake, Palette, CheckCircle2, Plane, CookingPot } from 'lucide-react';
-import { about } from '../data/portfolioData';
+import { useEffect, useRef } from "react";
+import { motion } from "framer-motion";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import {
+  Code2,
+  HeartHandshake,
+  Palette,
+  CheckCircle2,
+  Plane,
+  CookingPot,
+} from "lucide-react";
+import { about } from "../data/portfolioData";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const hobbyIcons = [Palette,  CookingPot, Plane];
+const hobbyIcons = [Palette, CookingPot, Plane];
 
 export default function About() {
   const sectionRef = useRef(null);
 
   useEffect(() => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches)
+      return undefined;
 
     const ctx = gsap.context(() => {
-      gsap.from('.about-reveal', {
+      gsap.from(".about-reveal", {
         y: 28,
         opacity: 0,
         duration: 0.7,
         stagger: 0.12,
-        ease: 'power3.out',
-        clearProps: 'transform,opacity',
+        ease: "power3.out",
+        clearProps: "transform,opacity",
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: 'top 80%',
+          start: "top 80%",
           once: true,
         },
       });
@@ -56,7 +64,9 @@ export default function About() {
             <div className="about-reveal rounded-2xl border border-[#E7E2DA] bg-[#FAF8F5] p-6 sm:p-7 dark:border-zinc-800 dark:bg-zinc-900/70">
               <div className="flex items-center gap-2.5 text-teal-800 dark:text-teal-300">
                 <Code2 className="h-5 w-5" />
-                <h3 className="font-display text-lg font-bold">My Programming Journey</h3>
+                <h3 className="font-display text-lg font-bold">
+                  My Programming Journey
+                </h3>
               </div>
               <p className="mt-3 leading-relaxed text-zinc-600 dark:text-zinc-300">
                 {about.journey}
@@ -66,7 +76,9 @@ export default function About() {
             <div className="about-reveal rounded-2xl border border-[#E7E2DA] bg-[#FAF8F5] p-6 sm:p-7 dark:border-zinc-800 dark:bg-zinc-900/70">
               <div className="flex items-center gap-2.5 text-amber-700 dark:text-amber-400">
                 <HeartHandshake className="h-5 w-5" />
-                <h3 className="font-display text-lg font-bold">The Work I Enjoy Most</h3>
+                <h3 className="font-display text-lg font-bold">
+                  The Work I Enjoy Most
+                </h3>
               </div>
               <p className="mt-3 leading-relaxed text-zinc-600 dark:text-zinc-300">
                 {about.workEnjoyed}
@@ -97,7 +109,8 @@ export default function About() {
                 Hobbies & Interests
               </h3>
               <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
-                Stepping away from screens keeps my creativity sharp and gives me fresh perspective on problem solving.
+                Stepping away from screens keeps my creativity sharp and gives
+                me fresh perspective on problem solving.
               </p>
 
               <div className="mt-6 space-y-4">
@@ -107,7 +120,11 @@ export default function About() {
                     <motion.div
                       key={hobby.title}
                       whileHover={{ y: -3 }}
-                      transition={{ type: 'spring', stiffness: 300, damping: 24 }}
+                      transition={{
+                        type: "spring",
+                        stiffness: 300,
+                        damping: 24,
+                      }}
                       className="rounded-xl border border-[#E7E2DA] bg-white p-4 shadow-2xs dark:border-zinc-800 dark:bg-zinc-900"
                     >
                       <div className="flex items-start gap-3">
@@ -127,8 +144,8 @@ export default function About() {
                   );
                 })}
               </div>
-                            <video
-                src="../../dist/images/julie.mp4"
+              <video
+                src="/public/images/julie - Copy.mp4"
                 controls
                 playsInline
                 preload="metadata"
