@@ -42,7 +42,7 @@ export default function BlogSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-teal-700 dark:text-teal-400">
-            07 /  Personal Stories & Hobbies
+            06 /  Personal Stories & Hobbies
           </p>
           <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-zinc-900 sm:text-4xl dark:text-white">
            Little Things I Love

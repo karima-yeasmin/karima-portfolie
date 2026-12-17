@@ -144,32 +144,32 @@ export const education = [
   },
 ];
 
-export const experience = [
-  {
-    role: "Frontend Developer (React)",
-    company: "PixelCraft Studio",
-    type: "Full-Time",
-    period: "Jun 2024 – Present",
-    location: "Dhaka (Hybrid)",
-    achievements: [
-      "Engineered modular React + Tailwind UI dashboards used by 8,000+ monthly active users across SaaS client portals.",
-      "Reduced initial JavaScript bundle payload by 32% through route-level code splitting and memoized data tables.",
-      "Partnered closely with product designers to ship WCAG AA-compliant forms, responsive navigation, and dark/light theme tokens.",
-    ],
-  },
-  {
-    role: "Web Development Intern",
-    company: "NextWave Digital",
-    type: "Internship",
-    period: "Jan 2024 – May 2024",
-    location: "Dhaka",
-    achievements: [
-      "Built 18+ reusable UI primitives (modals, filter drawers, toast notifications, data cards) documented for a 5-person dev team.",
-      "Integrated RESTful endpoints with optimistic loading states and graceful error boundaries.",
-      "Improved mobile Lighthouse accessibility and performance scores from 74 to 96 across flagship landing pages.",
-    ],
-  },
-];
+// export const experience = [
+//   {
+//     role: "Frontend Developer (React)",
+//     company: "PixelCraft Studio",
+//     type: "Full-Time",
+//     period: "Jun 2024 – Present",
+//     location: "Dhaka (Hybrid)",
+//     achievements: [
+//       "Engineered modular React + Tailwind UI dashboards used by 8,000+ monthly active users across SaaS client portals.",
+//       "Reduced initial JavaScript bundle payload by 32% through route-level code splitting and memoized data tables.",
+//       "Partnered closely with product designers to ship WCAG AA-compliant forms, responsive navigation, and dark/light theme tokens.",
+//     ],
+//   },
+//   {
+//     role: "Web Development Intern",
+//     company: "NextWave Digital",
+//     type: "Internship",
+//     period: "Jan 2024 – May 2024",
+//     location: "Dhaka",
+//     achievements: [
+//       "Built 18+ reusable UI primitives (modals, filter drawers, toast notifications, data cards) documented for a 5-person dev team.",
+//       "Integrated RESTful endpoints with optimistic loading states and graceful error boundaries.",
+//       "Improved mobile Lighthouse accessibility and performance scores from 74 to 96 across flagship landing pages.",
+//     ],
+//   },
+// ];
 
 export const projects = [
   {

@@ -42,7 +42,7 @@ export default function CraftSection() {
       id="craft"
       className="border-t border-[#E7E2DA] bg-[#FAF8F5] py-16 sm:py-24 dark:border-zinc-800 dark:bg-[#0E1312]"
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl  px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <p className="font-mono text-xs font-semibold uppercase tracking-widest text-amber-700 dark:text-amber-400">
             06 / BEHIND THE CRAFT (WHAT MAKES ME DIFFERENT)

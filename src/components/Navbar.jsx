@@ -29,26 +29,27 @@ export default function Navbar({ darkMode, onToggleDark }) {
   const navigate = useNavigate();
   const { scrollTo } = useSmoothScroll();
 
-  useEffect(() => {
-    const onScroll = () => {
-      setScrolled(window.scrollY > 16);
+ useEffect(() => {
+  const onScroll = () => {
+    setScrolled(window.scrollY > 16);
 
-      if (location.pathname !== '/') return;
-      const scrollPos = window.scrollY + 140;
-      for (let i = navLinks.length - 1; i >= 0; i--) {
-        const el = document.getElementById(navLinks[i].target);
-        if (el && el.offsetTop <= scrollPos) {
-          setActiveSection(navLinks[i].target);
-          return;
-        }
+    if (location.pathname !== '/') return;
+    const line = window.innerHeight * 0.4;
+
+    for (let i = navLinks.length - 1; i >= 0; i--) {
+      const el = document.getElementById(navLinks[i].target);
+      if (el && el.getBoundingClientRect().top <= line) {
+        setActiveSection(navLinks[i].target);
+        return;
       }
-      setActiveSection('');
-    };
+    }
+    setActiveSection('');
+  };
 
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-    return () => window.removeEventListener('scroll', onScroll);
-  }, [location.pathname]);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  return () => window.removeEventListener('scroll', onScroll);
+}, [location.pathname]);
 
   useEffect(() => {
     const ctx = gsap.context(() => {

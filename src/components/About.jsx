@@ -127,6 +127,13 @@ export default function About() {
                   );
                 })}
               </div>
+                            <video
+                src="../../dist/images/julie.mp4"
+                controls
+                playsInline
+                preload="metadata"
+                className="mt-6 w-full rounded-xl border border-[#E7E2DA] bg-black dark:border-zinc-800"
+              />
             </div>
           </div>
         </div>
