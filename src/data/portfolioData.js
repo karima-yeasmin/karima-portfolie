@@ -8,8 +8,8 @@ export const profile = {
 
   location: "Rajshahi, Bangladesh",
   availability: "Available for Full-Time & Freelance Projects",
-  photo: "/public/images/karima - Copy.jpg",
-  resumeUrl: "/public/Karima-Yeasmin-Resume-Final.pdf",
+  photo: "/images/karima - Copy.jpg",
+  resumeUrl: "/Karima-Yeasmin-Resume-Final.pdf",
   resumeFileName: "Karima-Yeasmin-Resume-Final.pdf",
 };
 
@@ -177,7 +177,7 @@ export const projects = [
   name: "Movie World",
   category: "Frontend Development • Movie Discovery App",
   year: "2026",
-    image: "/public/images/movie.png",
+    image: "/images/movie.png",
     shortSummary:
     "A movie discovery web application where users can explore movies and enjoy a movie-focused browsing experience.",
   description:
@@ -212,7 +212,7 @@ export const projects = [
   name: "Book Borrow",
   category: "Web Application • Book Borrowing Platform",
   year: "2026",
-  image: "/public/images/book - Copy.png",
+  image: "/images/book - Copy.png",
   shortSummary:
     "A book borrowing platform where users can explore featured books, discover reading options, and view book details.",
   description:
@@ -249,7 +249,7 @@ export const projects = [
     name: "EventHive",
     category: "Backend Development • Event Booking API",
     year: "2026",
-    image: "/public/images/Screenshot.png",
+    image: "/images/Screenshot.png",
      shortSummary:
       "A backend application for managing events and bookings with secure authentication and role-based access control.",
     description:

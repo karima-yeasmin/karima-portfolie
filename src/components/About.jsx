@@ -145,7 +145,7 @@ export default function About() {
                 })}
               </div>
               <video
-                src="/public/images/julie - Copy.mp4"
+                src="/images/julie - Copy.mp4"
                 controls
                 playsInline
                 preload="metadata"
